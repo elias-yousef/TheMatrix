@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "matrix-loader"
+version = "1.0.0"
+description = "Zion system program loading module"
+authors = ["Elias <your_email@student.42amman.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+numpy = "2.1.0"
+pandas = "2.2.2"
+matplotlib = "3.9.2"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
